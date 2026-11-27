@@ -10,7 +10,7 @@
 
 ## Change product prices
 Open `index.html` and find the product card you want. Update BOTH:
-1. `data-price="899"`
+1. `data-price="799"`
 2. `<div class="price">₹899</div>`
 
 Example: change 899 to 1299 in both places.
