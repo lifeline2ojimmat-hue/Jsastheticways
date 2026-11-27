@@ -1021,7 +1021,16 @@
 <!-- EmailJS: lets this static site email you an order notification without a backend.
      Free sign-up at https://www.emailjs.com — then fill in EMAILJS_* constants further down. -->
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<style id="cart-drawer-scroll-fix">
+/* Buy Now / Cart drawer: the whole panel scrolls, so coupon, address, payment
+   and the Place Order button can always be reached (also on small phones). */
+#cartOverlay .drawer{height:100vh;height:100dvh;bottom:auto;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y}
+#cartOverlay .drawer-head{position:sticky;top:0;z-index:5;background:var(--bg-alt)}
+#cartOverlay .drawer-body{flex:0 0 auto;overflow:visible;min-height:96px}
+#cartOverlay .drawer-foot{flex:0 0 auto;padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
+</style>
 <script src="site-config.js" charset="utf-8"></script>
+<script src="extras.js" defer charset="utf-8"></script>
 </head>
 <body>
 

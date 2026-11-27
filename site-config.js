@@ -12,5 +12,14 @@ window.SITE_CONFIG = {
   coupons: {
     "JSNEW15": { type: "percent", value: 15 },
     "FLAT100": { type: "flat", value: 100 }
-  }
+  },
+
+  // Size Guide table. Remove the two slashes at the start of each line below
+  // and put YOUR real measurements. Until then, customers see a
+  // "message us on WhatsApp" box instead.
+  // sizeGuide: {
+  //   headers: ["Size", "Chest (in)", "Length (in)"],
+  //   rows: [["S", "", ""], ["M", "", ""], ["L", "", ""], ["XL", "", ""]],
+  //   note: "Measurements in inches."
+  // }
 };
